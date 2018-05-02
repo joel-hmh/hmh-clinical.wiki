@@ -10,5 +10,8 @@ Simple React Bootstrap 4 components
 * [WebPack](https://webpack.js.org/)
 A bundler for javascript and friends. Packs many modules into a few bundled assets. 
 
+* [NPM ](https://www.npmjs.com/)
+Package manager for JavaScript and the world's largest software registry.
+
 * [NodeJS](https://nodejs.org/en/)
 JavaScript runtime built on Chrome's V8 JavaScript engine.
